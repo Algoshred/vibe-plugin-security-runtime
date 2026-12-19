@@ -4,7 +4,7 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "description": "Continuous runtime checks for the runtime.continuous lifecycle stage — Trivy rescan against deployed images + kube-bench against cluster nodes. Skips gracefully when no kubeconfig or registry creds are present. Registers as a security.runtime provider with @vibecontrols/vibe-plugin-security.",
+  "description": "Continuous runtime checks for the runtime.continuous lifecycle stage \u2014 Trivy rescan against deployed images + kube-bench against cluster nodes. Skips gracefully when no kubeconfig or registry creds are present. Registers as a security.runtime provider with @vibecontrols/vibe-plugin-security.",
   "engines": {
     "bun": ">=1.4.4"
   },
@@ -75,7 +75,8 @@
     "dist/**/*",
     "!dist/**/*.map",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "vibe-plugin.sig.json"
   ],
   "packageManager": "bun@1.4.4",
   "boff": {
